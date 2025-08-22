@@ -1,0 +1,22 @@
+{
+  "name": "03-find-a-friend",
+  "version": "1.0.0",
+  "description": "API de uma aplicação para a adoção de animais, a FindAFriend API.",
+  "engines": {
+    "node": "22.18.0"
+  },
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsup src --out-dir build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "tsup": "^8.5.0",
+    "tsx": "^4.20.4",
+    "typescript": "^5.9.2"
+  }
+}
