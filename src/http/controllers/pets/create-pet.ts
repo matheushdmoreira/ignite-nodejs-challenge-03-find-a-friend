@@ -32,8 +32,6 @@ export async function createPetController(
       return reply.status(404).send({ message: error.message })
     }
 
-    console.error(error)
-
     return reply.status(500).send({ message: 'Internal server error' })
   }
 }

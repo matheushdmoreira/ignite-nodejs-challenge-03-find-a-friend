@@ -3,8 +3,9 @@ import { PrismaPetsRepository } from '@/repositories/prisma/prisma-pets-reposito
 import { CreatePetUseCase } from '@/use-cases/create-pet'
 
 export function makeCreatePetUseCase() {
-  return new CreatePetUseCase(
-    new PrismaOrgsRepository(),
-    new PrismaPetsRepository(),
-  )
+  const orgsRepository = new PrismaOrgsRepository()
+  const petsRepository = new PrismaPetsRepository()
+  const createPetUseCase = new CreatePetUseCase(orgsRepository, petsRepository)
+
+  return createPetUseCase
 }
