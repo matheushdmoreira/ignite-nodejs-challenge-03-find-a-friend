@@ -40,6 +40,32 @@ API de uma aplicação para a adoção de animais, a FindAFriend API.
 
 - [x] Os dados da aplicação precisam estar persistidos em um banco PostgreSQL;
 
+## Executando o projeto
+
+Abaixo seguem as instruções para você executar o projeto em sua máquina.
+
+Comece clonando o repositório:
+
+```sh
+git clone https://github.com/matheushdmoreira/ignite-nodejs-challenge-03-find-a-friend.git
+```
+
+### Back-end
+
+Esse projeto é construído em Node.js, mais especificamente sua versão LTS.
+
+> Você pode instalar o Node.js seguindo [esse guia](https://efficient-sloth-d85.notion.site/Instalando-o-Node-js-d40fdabe8f0a491eb33b85da93d90a2f).
+
+Após instalar o Node.js, vamos acessar a pasta do projeto, instalar as dependências e, então, subir o servidor HTTP.
+
+```sh
+# Instalando as dependências
+npm install
+
+# Subir o servidor HTTP
+npm run dev
+```
+
 ## Links rápidos ↗
 
 - [Link do desafio | Notion 🎲](https://efficient-sloth-d85.notion.site/Desafio-03-0b927eb32dbd4f21ab40224ffdf6cf19)
