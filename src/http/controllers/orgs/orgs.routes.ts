@@ -1,7 +1,9 @@
 import { FastifyInstance } from 'fastify'
 
-import { createOrgController } from '@/http/controllers/orgs/create-org'
+import { authenticateOrgController } from './authenticate-org'
+import { createOrgController } from './create-org'
 
 export async function orgsRoutes(app: FastifyInstance) {
   app.post('/orgs', createOrgController)
+  app.post('/orgs/authenticate', authenticateOrgController)
 }
