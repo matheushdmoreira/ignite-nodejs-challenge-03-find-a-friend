@@ -1,0 +1,1 @@
+CREATE DATABASE find-a-friend-test;
